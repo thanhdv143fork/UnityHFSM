@@ -47,3 +47,4 @@ Automatically updated by the [Sync Upstream](.github/workflows/sync-upstream.yml
 | 2026-12-05 10:38:40 | Inspiaaa/UnityHFSM | f8fdc2e | Already up to date |
 | 2026-12-06 10:18:08 | Inspiaaa/UnityHFSM | f8fdc2e | Already up to date |
 | 2026-12-07 11:29:09 | Inspiaaa/UnityHFSM | f8fdc2e | Already up to date |
+| 2026-12-08 13:09:23 | Inspiaaa/UnityHFSM | f8fdc2e | Already up to date |
